@@ -1,4 +1,4 @@
-﻿# MEMORY-ALLOCATION-SIMULATOR
+# MEMORY-ALLOCATION-SIMULATOR
 
 A repository for a memory-allocation simulator project.
 
