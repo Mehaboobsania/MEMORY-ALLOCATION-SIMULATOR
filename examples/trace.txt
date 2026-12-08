@@ -1,0 +1,22 @@
+# Trace format:
+#   alloc NAME SIZE   allocate NAME units
+#   free NAME         release NAME
+#   compact           compact memory
+#   map               print map
+#   stats             print stats
+#   # comment
+
+alloc A 30
+alloc B 20
+alloc C 20
+free B
+alloc D 15
+alloc E 25
+free A
+free C
+alloc F 40
+map
+stats
+compact
+map
+stats
